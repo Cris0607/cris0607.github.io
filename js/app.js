@@ -139,7 +139,7 @@ function initScrollReveal() {
     }
 
     const targets = document.querySelectorAll(
-        ".section-heading, .about-card, .skill-card, .project-card, .experience-item, .contact-card"
+        ".section-heading, .about-content, .skill-card, .project-card, .experience-item, .contact-card"
     );
 
     const observer = new IntersectionObserver((entries) => {
