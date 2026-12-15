@@ -1,86 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Cristhian Guamán | Portfolio</title>
+    <title>Cristhian Guamán | Computer Engineering Portfolio</title>
+    <meta name="description" content="Computer Engineering student with experience in full-stack development, IT infrastructure, cloud, automation, and systems integration. Explore projects and training.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cris0607.github.io/">
+    <meta name="theme-color" content="#07090d">
 
-    <meta
-        name="description"
-        content="Portfolio of Cristhian Guamán, Computer Engineering student focused on software development, distributed systems and cybersecurity."
-    >
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cristhian Guamán | Computer Engineering Portfolio">
+    <meta property="og:description" content="Computer Engineering student with experience in full-stack development, IT infrastructure, cloud, automation, and systems integration. Explore projects and training.">
+    <meta property="og:url" content="https://cris0607.github.io/">
+    <meta property="og:image" content="https://cris0607.github.io/assets/social/cristhian-guaman-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CG monogram beside Cristhian Guamán, Computer Engineering Student, Full Stack Development, and IT Infrastructure &amp; Cloud.">
 
-    <link
-        rel="stylesheet"
-        href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-    >
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cristhian Guamán | Computer Engineering Portfolio">
+    <meta name="twitter:description" content="Computer Engineering student with experience in full-stack development, IT infrastructure, cloud, automation, and systems integration. Explore projects and training.">
+    <meta name="twitter:image" content="https://cris0607.github.io/assets/social/cristhian-guaman-social.jpg">
+    <meta name="twitter:image:alt" content="CG monogram beside Cristhian Guamán, Computer Engineering Student, Full Stack Development, and IT Infrastructure &amp; Cloud.">
 
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/styles.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://cris0607.github.io/#website",
+                "url": "https://cris0607.github.io/",
+                "name": "Cristhian Guamán | Computer Engineering Portfolio",
+                "inLanguage": "en",
+                "author": {
+                    "@id": "https://cris0607.github.io/#person"
+                }
+            },
+            {
+                "@type": "ProfilePage",
+                "@id": "https://cris0607.github.io/#profile",
+                "url": "https://cris0607.github.io/",
+                "name": "Cristhian Guamán | Computer Engineering Portfolio",
+                "description": "Computer Engineering student with experience in full-stack development, IT infrastructure, cloud, automation, and systems integration.",
+                "inLanguage": "en",
+                "isPartOf": {
+                    "@id": "https://cris0607.github.io/#website"
+                },
+                "mainEntity": {
+                    "@id": "https://cris0607.github.io/#person"
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://cris0607.github.io/#person",
+                "name": "Cristhian Guamán",
+                "url": "https://cris0607.github.io/",
+                "description": "Computer Engineering student at Universidad de Especialidades Espíritu Santo (UEES).",
+                "sameAs": [
+                    "https://github.com/Cris0607",
+                    "https://www.linkedin.com/in/crisgs06/"
+                ],
+                "knowsAbout": [
+                    "Full-stack development",
+                    "IT infrastructure",
+                    "Cloud computing",
+                    "IT automation",
+                    "Systems integration",
+                    "Distributed systems"
+                ],
+                "hasCredential": [
+                    {
+                        "@type": "EducationalOccupationalCredential",
+                        "name": "AWS Academy Graduate — Cloud Developing — Training Badge",
+                        "credentialCategory": "Training badge",
+                        "url": "https://www.credly.com/go/wigiZeiz"
+                    },
+                    {
+                        "@type": "EducationalOccupationalCredential",
+                        "name": "AWS Academy Graduate — Cloud Web Application Builder — Training Badge",
+                        "credentialCategory": "Training badge",
+                        "url": "https://www.credly.com/go/O78to1v3"
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- Header -->
     <header class="header">
-        <nav class="navbar container">
+        <nav class="navbar container" aria-label="Primary">
 
-            <a href="#home" class="logo">
+            <a href="#home" class="logo" aria-label="CG — Cristhian Guamán, home">
                 CG<span>.</span>
             </a>
-
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
 
             <button
                 type="button"
                 class="menu-toggle"
                 aria-label="Open navigation menu"
                 aria-expanded="false"
+                aria-controls="primary-navigation"
+                hidden
             >
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#credentials">Training</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
         </nav>
     </header>
 
 
     <!-- Main -->
-    <main>
+    <main id="main-content" tabindex="-1">
 
         <!-- Hero -->
-        <section class="hero" id="home">
+        <section class="hero" id="home" tabindex="-1">
 
             <div class="container hero-layout">
 
                 <div class="hero-content">
 
-                    <p class="hero-label">
-                        COMPUTER ENGINEERING STUDENT
+                    <p class="hero-label">Computer Engineering Student</p>
+
+                    <h1><span>Cristhian Guamán</span></h1>
+
+                    <ul class="hero-focus" aria-label="Professional focus">
+                        <li>Full Stack Development</li>
+                        <li>IT Infrastructure &amp; Cloud</li>
+                    </ul>
+
+                    <p class="hero-statement">
+                        I build software, automate IT processes, and integrate systems.
                     </p>
 
-                    <h1>
-                        Hi, I'm
-                        <span>Cristhian Guamán.</span>
-                    </h1>
-
-                    <h2>
-                        I build software and explore modern technologies.
-                    </h2>
-
                     <p class="hero-description">
-                        Computer Engineering student interested in software
-                        development, distributed systems and cybersecurity.
-                        I enjoy turning ideas into functional and scalable
-                        technology solutions.
+                        My systems internship at Fortius covered enterprise IT support and cloud services.
+                        My academic projects include web applications, distributed systems, and data processing.
                     </p>
 
                     <div class="hero-buttons">
@@ -103,34 +180,31 @@
                 </div>
 
 
-                <div class="hero-visual" aria-hidden="true">
+                <div class="hero-visual">
+                    <div class="hero-decoration" aria-hidden="true">
+                        <div class="hero-orbit orbit-one"></div>
+                        <div class="hero-orbit orbit-two"></div>
 
-                    <div class="hero-orbit orbit-one"></div>
-                    <div class="hero-orbit orbit-two"></div>
+                        <div class="hero-core">
+                            <span class="hero-core-logo">CG.</span>
 
-                    <div class="hero-core">
-                        <span class="hero-core-logo">CG.</span>
+                            <p>COMPUTER ENGINEERING</p>
+                        </div>
 
-                        <p>COMPUTER ENGINEERING</p>
 
-                        <span class="hero-core-status">
-                            Building · Learning · Exploring
+                        <span class="floating-tech tech-one">
+                            Software Development
+                        </span>
+
+                        <span class="floating-tech tech-two">
+                            IT Infrastructure
+                        </span>
+
+                        <span class="floating-tech tech-three">
+                            Cloud &amp; Automation
                         </span>
                     </div>
-
-
-                    <span class="floating-tech tech-one">
-                        Software
-                    </span>
-
-                    <span class="floating-tech tech-two">
-                        Distributed Systems
-                    </span>
-
-                    <span class="floating-tech tech-three">
-                        Cybersecurity
-                    </span>
-
+                    <button type="button" class="hero-motion-toggle" hidden>Pause motion</button>
                 </div>
 
             </div>
@@ -141,9 +215,7 @@
         </section>
 
 
-        <!-- Temporary sections -->
-
-        <section class="section about-section" id="about">
+        <section class="section about-section" id="about" tabindex="-1">
             <div class="container">
 
                 <div class="section-heading">
@@ -152,756 +224,614 @@
                 </div>
 
                 <div class="about-grid">
+                    <p class="about-highlight">
+                        I study Computer Engineering at Universidad de Especialidades Espíritu Santo
+                        (UEES). During my systems internship at Fortius, I supported corporate IT and
+                        worked with Windows infrastructure, cloud services, and application integrations.
+                    </p>
 
                     <div class="about-content">
-
-                        <p class="about-highlight">
-                            I'm a Computer Engineering student passionate about
-                            building practical technology solutions and continuously
-                            exploring new areas of software and infrastructure.
+                        <p>
+                            My academic work includes full-stack applications and data analysis. I’m interested
+                            in software architecture, cybersecurity, and distributed systems.
                         </p>
 
                         <p>
-                            My academic journey has allowed me to work with different
-                            areas of computing, including web development, object-oriented
-                            programming, distributed systems, algorithms, databases,
-                            containerization and software architecture.
+                            I use Git branches, focused commits, and pull requests to collaborate. I review
+                            and test AI-assisted changes before integrating them.
                         </p>
-
-                        <p>
-                            I am currently expanding my professional experience through
-                            an internship in the systems area, while continuing to build
-                            academic and personal projects that strengthen my technical
-                            skills.
-                        </p>
-
-                        <p>
-                            I'm especially interested in software development,
-                            distributed systems and cybersecurity, and I enjoy learning
-                            how different technologies work together to solve real-world
-                            problems.
-                        </p>
-
                     </div>
-
-
-                    <div class="about-cards">
-
-                        <article class="about-card">
-                            <span class="about-card-number">01</span>
-
-                            <div>
-                                <p class="about-card-label">EDUCATION</p>
-                                <h3>Computer Engineering</h3>
-                                <p>Universidad de Especialidades Espíritu Santo</p>
-                            </div>
-                        </article>
-
-
-                        <article class="about-card">
-                            <span class="about-card-number">02</span>
-
-                            <div>
-                                <p class="about-card-label">CURRENT STAGE</p>
-                                <h3>7th Semester</h3>
-                                <p>Building academic and personal software projects.</p>
-                            </div>
-                        </article>
-
-
-                        <article class="about-card">
-                            <span class="about-card-number">03</span>
-
-                            <div>
-                                <p class="about-card-label">EXPERIENCE</p>
-                                <h3>Systems Intern</h3>
-                                <p>Gaining professional experience in technology environments.</p>
-                            </div>
-                        </article>
-
-
-                        <article class="about-card">
-                            <span class="about-card-number">04</span>
-
-                            <div>
-                                <p class="about-card-label">INTERESTS</p>
-                                <h3>Software & Infrastructure</h3>
-                                <p>Distributed systems, cybersecurity and software development.</p>
-                            </div>
-                        </article>
-
-                    </div>
-
                 </div>
 
             </div>
         </section>
 
 
-        <section class="section skills-section" id="skills">
+        <section class="section skills-section" id="skills" tabindex="-1">
             <div class="container">
-
                 <div class="skills-header">
-
                     <div class="section-heading">
                         <p class="section-label">TECHNOLOGIES</p>
-                        <h2 class="section-title">Skills & Technologies</h2>
+                        <h2 class="section-title">Skills &amp; Technologies</h2>
                     </div>
 
                     <p class="skills-intro">
-                        Technologies and tools I have worked with through academic,
-                        personal and professional projects.
+                        Tools and practices from enterprise IT, academic projects, and foundational study.
                     </p>
-
                 </div>
-
 
                 <div class="skills-grid">
-
-                    <!-- Languages -->
                     <article class="skill-card">
-
-                        <div class="skill-card-header">
-                            <span class="skill-number">01</span>
-                            <span class="skill-category">LANGUAGES</span>
-                        </div>
-
                         <h3>Programming Languages</h3>
-
-                        <p>
-                            Languages I have used across software development,
-                            algorithms, desktop applications and academic projects.
-                        </p>
-
-                        <div class="technology-list">
-                            <span>
-                                <i class="devicon-java-plain" aria-hidden="true"></i>
-                                Java
-                            </span>
-
-                            <span>
-                                <i class="devicon-python-plain" aria-hidden="true"></i>
-                                Python
-                            </span>
-
-                            <span>
-                                <i class="devicon-javascript-plain" aria-hidden="true"></i>
-                                JavaScript
-                            </span>
-
-                            <span>
-                                <i class="devicon-csharp-plain" aria-hidden="true"></i>
-                                C#
-                            </span>
-
-                            <span>SQL</span>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="professional">Professional Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#csharp"></use>
+                                    </svg>
+                                    C#
+                                </li>
+                            </ul>
                         </div>
-
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#java"></use>
+                                    </svg>
+                                    Java
+                                </li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#python"></use>
+                                    </svg>
+                                    Python
+                                </li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#javascript"></use>
+                                    </svg>
+                                    JavaScript
+                                </li>
+                                <li>TypeScript</li>
+                                <li>SQL</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="foundational">Foundational Knowledge</p>
+                            <ul class="technology-list" role="list">
+                                <li>PowerShell</li>
+                            </ul>
+                        </div>
                     </article>
 
-
-                    <!-- Web -->
                     <article class="skill-card">
-
-                        <div class="skill-card-header">
-                            <span class="skill-number">02</span>
-                            <span class="skill-category">WEB</span>
+                        <h3>Frontend Development</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>Angular</li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#react"></use>
+                                    </svg>
+                                    React
+                                </li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#html5"></use>
+                                    </svg>
+                                    HTML5
+                                </li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#css3"></use>
+                                    </svg>
+                                    CSS3
+                                </li>
+                                <li>Bootstrap</li>
+                                <li>Tailwind CSS</li>
+                                <li>RxJS</li>
+                                <li>Vite</li>
+                            </ul>
                         </div>
-
-                        <h3>Web Development</h3>
-
-                        <p>
-                            Frontend and backend technologies used to build
-                            modern web applications.
-                        </p>
-
-                        <div class="technology-list">
-                            <span>
-                                <i class="devicon-html5-plain" aria-hidden="true"></i>
-                                HTML5
-                            </span>
-
-                            <span>
-                                <i class="devicon-css3-plain" aria-hidden="true"></i>
-                                CSS3
-                            </span>
-
-                            <span>
-                                <i class="devicon-react-original" aria-hidden="true"></i>
-                                React
-                            </span>
-
-                            <span>
-                                <i class="devicon-nodejs-plain" aria-hidden="true"></i>
-                                Node.js
-                            </span>
-
-                            <span>
-                                <i class="devicon-express-original" aria-hidden="true"></i>
-                                Express
-                            </span>
-                        </div>
-
                     </article>
 
-
-                    <!-- Data -->
                     <article class="skill-card">
-
-                        <div class="skill-card-header">
-                            <span class="skill-number">03</span>
-                            <span class="skill-category">DATA</span>
+                        <h3>Backend Development</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>NestJS</li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#nodejs"></use>
+                                    </svg>
+                                    Node.js
+                                </li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#express"></use>
+                                    </svg>
+                                    Express
+                                </li>
+                                <li>REST API Development</li>
+                                <li>TypeORM</li>
+                                <li>Swagger / OpenAPI</li>
+                            </ul>
                         </div>
-
-                        <h3>Databases</h3>
-
-                        <p>
-                            Relational and NoSQL databases used in different
-                            application architectures.
-                        </p>
-
-                        <div class="technology-list">
-                            <span>
-                                <i class="devicon-mysql-original" aria-hidden="true"></i>
-                                MySQL
-                            </span>
-
-                            <span>
-                                <i class="devicon-mongodb-plain" aria-hidden="true"></i>
-                                MongoDB
-                            </span>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="professional">Professional Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>.NET for Windows Tools</li>
+                                <li>REST API Analysis</li>
+                            </ul>
                         </div>
-
                     </article>
 
-
-                    <!-- Infrastructure -->
                     <article class="skill-card">
-
-                        <div class="skill-card-header">
-                            <span class="skill-number">04</span>
-                            <span class="skill-category">INFRASTRUCTURE</span>
+                        <h3>Databases &amp; Data Management</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>PostgreSQL</li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#mongodb"></use>
+                                    </svg>
+                                    MongoDB
+                                </li>
+                                <li>Mongoose</li>
+                            </ul>
                         </div>
-
-                        <h3>Infrastructure & DevOps</h3>
-
-                        <p>
-                            Technologies used for containerization, orchestration,
-                            networking and collaborative development.
-                        </p>
-
-                        <div class="technology-list">
-                            <span>
-                                <i class="devicon-docker-plain" aria-hidden="true"></i>
-                                Docker
-                            </span>
-
-                            <span>
-                                <i class="devicon-kubernetes-plain" aria-hidden="true"></i>
-                                Kubernetes
-                            </span>
-
-                            <span>Tailscale</span>
-
-                            <span>
-                                <i class="devicon-git-plain" aria-hidden="true"></i>
-                                Git
-                            </span>
-
-                            <span>
-                                <i class="devicon-github-original" aria-hidden="true"></i>
-                                GitHub
-                            </span>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="professional">Professional Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>CSV</li>
+                                <li>Excel / XLSX</li>
+                            </ul>
                         </div>
-
                     </article>
 
-
-                    <!-- Tools -->
-                    <article class="skill-card skill-card-full">
-
-                        <div class="skill-card-header">
-                            <span class="skill-number">05</span>
-                            <span class="skill-category">TOOLS</span>
+                    <article class="skill-card">
+                        <h3>Cloud, DevOps &amp; Distributed Systems</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="professional">Professional Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>Microsoft Azure</li>
+                            </ul>
                         </div>
-
-                        <h3>Development Environment</h3>
-
-                        <p>
-                            Tools and IDEs I use across web, desktop, mobile
-                            and software development projects.
-                        </p>
-
-                        <div class="technology-list">
-                            <span>
-                                <i class="devicon-vscode-plain" aria-hidden="true"></i>
-                                VS Code
-                            </span>
-
-                            <span>
-                                <i class="devicon-visualstudio-plain" aria-hidden="true"></i>
-                                Visual Studio
-                            </span>
-
-                            <span>
-                                <i class="devicon-intellij-plain" aria-hidden="true"></i>
-                                IntelliJ IDEA
-                            </span>
-
-                            <span>
-                                <i class="devicon-androidstudio-plain" aria-hidden="true"></i>
-                                Android Studio
-                            </span>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#docker"></use>
+                                    </svg>
+                                    Docker
+                                </li>
+                                <li>Docker Compose</li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#kubernetes"></use>
+                                    </svg>
+                                    Kubernetes
+                                </li>
+                                <li>Nginx</li>
+                            </ul>
                         </div>
+                    </article>
 
+                    <article class="skill-card">
+                        <h3>IT Infrastructure &amp; Automation</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="professional">Professional Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>Windows</li>
+                                <li>Active Directory</li>
+                                <li>WMI</li>
+                                <li>Windows Registry</li>
+                                <li>NAS</li>
+                                <li>SMB</li>
+                                <li>DNS</li>
+                                <li>Firewalls</li>
+                                <li>SFTP</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="foundational">Foundational Knowledge</p>
+                            <ul class="technology-list" role="list">
+                                <li>Linux</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Software Architecture &amp; Security</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>Modular Architecture</li>
+                                <li>Layered Architecture</li>
+                                <li>Microservices</li>
+                                <li>OOP</li>
+                                <li>JWT</li>
+                                <li>Role-Based Authorization</li>
+                                <li>bcrypt</li>
+                                <li>CORS</li>
+                                <li>Helmet</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="professional">Professional Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>ISO/IEC 27001 Activities</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="foundational">Foundational Knowledge</p>
+                            <ul class="technology-list" role="list">
+                                <li>DDD Concepts</li>
+                                <li>C4 Model</li>
+                                <li>Space-Based Architecture</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Data Processing &amp; Algorithms</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>PySpark</li>
+                                <li>RDDs</li>
+                                <li>BFS &amp; DFS</li>
+                                <li>NetworkX</li>
+                                <li>Matplotlib</li>
+                                <li>Google Colab</li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="foundational">Foundational Knowledge</p>
+                            <ul class="technology-list" role="list">
+                                <li>Apache Hadoop</li>
+                                <li>HDFS</li>
+                                <li>YARN</li>
+                                <li>MapReduce</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Testing &amp; Quality Assurance</h3>
+                        <div class="skill-group">
+                            <p class="skill-context" data-scope="academic">Academic Project Experience</p>
+                            <ul class="technology-list" role="list">
+                                <li>Unit Testing</li>
+                                <li>API Testing</li>
+                                <li>Integration Testing</li>
+                                <li>E2E Testing</li>
+                                <li>Contract Testing</li>
+                                <li>Vitest</li>
+                                <li>Supertest</li>
+                                <li>Angular TestBed</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="skill-card skill-card-tools">
+                        <h3>Development Tools</h3>
+                        <div class="skill-group">
+                            <ul class="technology-list" role="list">
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#git"></use>
+                                    </svg>
+                                    Git
+                                </li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#github"></use>
+                                    </svg>
+                                    GitHub
+                                </li>
+                                <li>npm</li>
+                                <li>Maven</li>
+                                <li>Bruno</li>
+                                <li>
+                                    <svg class="technology-icon" aria-hidden="true" focusable="false">
+                                        <use href="assets/technology-icons.svg#vscode"></use>
+                                    </svg>
+                                    Visual Studio Code
+                                </li>
+                                <li>Rider</li>
+                                <li>AI-Assisted Development</li>
+                            </ul>
+                        </div>
                     </article>
 
                 </div>
-
             </div>
         </section>
 
 
-        <section class="section projects-section" id="projects">
+        <section class="section projects-section" id="projects" tabindex="-1" aria-labelledby="projects-title">
             <div class="container">
-
-                <div class="projects-header">
-
-                    <div class="section-heading">
-                        <p class="section-label">SELECTED WORK</p>
-                        <h2 class="section-title">Featured Projects</h2>
-                    </div>
-
-                    <p class="projects-intro">
-                        A selection of academic and personal projects where I have
-                        explored software development, web technologies, mobile
-                        applications and infrastructure.
-                    </p>
-
+                <div class="section-heading">
+                    <h2 class="section-title" id="projects-title">Featured Projects</h2>
                 </div>
-
 
                 <div class="projects-grid">
-
-                    <!-- Project 01 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">01</span>
-
-                            <div class="project-visual-content">
-                                <span>INVENTORY</span>
-                                <strong>Inventory System</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card project-lead" aria-labelledby="album-title">
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">01</span>
-                                <span class="project-type">WEB APPLICATION</span>
-                            </div>
-
-                            <h3>Inventory System</h3>
-
-                            <p>
-                                Web-based inventory management project developed
-                                to explore application development, backend services
-                                and containerized environments.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Node.js</span>
-                                <span>Express</span>
-                                <span>Docker</span>
-                                <span>HTML</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/inventario"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                            >
-                                View Repository
-                                <span>↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="album-title">Photo Album</h3>
+                            <p class="project-summary">A full-stack photo library for browsing, finding, and organizing images.</p>
+                            <p>I built the Angular gallery with search and pagination and the NestJS API with photo and album CRUD, JWT authentication, and role and ownership checks.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>Angular</li><li>TypeScript</li><li>NestJS</li><li>PostgreSQL</li><li>TypeORM</li>
+                            </ul>
+                            <p class="project-evidence">Validated locally with unit tests, PostgreSQL end-to-end tests, and browser integration. The Swagger capture shows the local API’s OpenAPI documentation.</p>
+                            <ul class="project-links" aria-label="Photo Album resources">
+                                <li><a class="project-link" href="https://github.com/Cris0607/angular-album-web/tree/1541088ef6c0f69bb71538344d44955439a27b56">Published Angular source <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/album-gallery-search.webp">Gallery search <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/album-upload.webp">Photo form <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/album-swagger.webp">Swagger UI capture <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
+                        <figure class="project-media">
+                            <img src="assets/projects/album-gallery.webp" width="1040" height="771" loading="lazy" decoding="async" alt="Photo Album gallery showing sample mountain, coastal and urban photographs with search and pagination controls">
+                            <figcaption>Gallery captured locally with CC0 photographs and demo records in a disposable PostgreSQL database.</figcaption>
+                        </figure>
                     </article>
 
-
-                    <!-- Project 02 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">02</span>
-
-                            <div class="project-visual-content">
-                                <span>WEB</span>
-                                <strong>Restaurant Website</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card" aria-labelledby="tasks-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/distributed-tasks.webp" width="870" height="585" loading="lazy" decoding="async" alt="Task dashboard showing four example tasks with status labels and edit and delete actions">
+                            <figcaption>Task list connected to a simulated API.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">02</span>
-                                <span class="project-type">WEB DEVELOPMENT</span>
-                            </div>
-
-                            <h3>Restaurant Website</h3>
-
-                            <p>
-                                Modern restaurant website currently being developed
-                                as part of my Web Application Development coursework.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/restaurante-web"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                            >
-                                View Repository
-                                <span>↗</span>
-                            </a>
-
+                            <p class="project-type">Collaborative academic project</p>
+                            <h3 id="tasks-title">Distributed Task Management</h3>
+                            <p class="project-summary">A browser client for maintaining shared tasks and updating their status.</p>
+                            <p>I built the frontend, packaged it with Nginx and Docker, and authored its Kubernetes resources. The browser reads the API endpoint from runtime configuration.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>JavaScript</li><li>Nginx</li><li>Docker</li><li>Kubernetes</li>
+                            </ul>
+                            <p class="project-evidence">Verified browser CRUD against a simulated API and rendered the Kubernetes manifests locally.</p>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 03 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">03</span>
-
-                            <div class="project-visual-content">
-                                <span>MOBILE</span>
-                                <strong>Mobile Application</strong>
+                    <article class="project-card" aria-labelledby="microservices-title">
+                        <figure class="project-media">
+                            <div class="service-diagram" aria-hidden="true">
+                                <div class="service-node service-reports"><strong>Reports</strong><span>HTTP aggregation</span></div>
+                                <div class="service-pair">
+                                    <div class="service-node"><strong>Courses</strong><span>Express API</span></div>
+                                    <div class="service-node"><strong>Students</strong><span>Express API</span></div>
+                                </div>
+                                <div class="service-node service-database"><strong>MongoDB</strong><span>Course storage</span></div>
                             </div>
-                        </div>
-
+                            <figcaption>Reports calls Courses and Students over HTTP. Courses stores its records in MongoDB.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">03</span>
-                                <span class="project-type">MOBILE DEVELOPMENT</span>
-                            </div>
-
-                            <h3>Mobile Application</h3>
-
-                            <p>
-                                Academic Android application created to practice
-                                mobile development concepts and Java-based
-                                application design.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Java</span>
-                                <span>Android Studio</span>
-                                <span>Android</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/ProyectoAppMobil"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                            >
-                                View Repository
-                                <span>↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic lab</p>
+                            <h3 id="microservices-title">Docker Compose Microservices</h3>
+                            <p class="project-summary">A reporting service that consolidates course and student data from separate APIs.</p>
+                            <p>I implemented the three Express services, connected Courses to MongoDB through Mongoose, and configured the Compose network and database health check.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>Node.js</li><li>Express</li><li>MongoDB</li><li>Mongoose</li><li>Docker Compose</li>
+                            </ul>
+                            <p class="project-evidence">In an isolated Compose run, Reports returned HTTP 503 during a Courses outage and HTTP 200 with preserved data after recovery.</p>
+                            <ul class="project-links" aria-label="Microservices resources">
+                                <li><a class="project-link" href="assets/projects/microservices-summary.png">API response capture <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 04 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">04</span>
-
-                            <div class="project-visual-content">
-                                <span>FULL STACK</span>
-                                <strong>Laravel Web Project</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card" aria-labelledby="react-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/react-contacts.webp" width="870" height="585" loading="lazy" decoding="async" alt="React contact directory with sample names, emails, and links to individual contacts">
+                            <figcaption>Contact list populated from simulated REST responses.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">04</span>
-                                <span class="project-type">WEB APPLICATION</span>
-                            </div>
-
-                            <h3>Laravel Web Project</h3>
-
-                            <p>
-                                Web development project created while learning
-                                server-side application development and the
-                                Laravel ecosystem.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Laravel</span>
-                                <span>PHP</span>
-                                <span>Blade</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/LenguajesWebProyectos"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                            >
-                                View Repository
-                                <span>↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="react-title">React Contacts Dashboard</h3>
+                            <p class="project-summary">A contact directory with a shareable route for each contact.</p>
+                            <p>I built reusable list and row components, integrated a REST API, and added route-driven details with loading and error feedback.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>React</li><li>TypeScript</li><li>Vite</li><li>Bootstrap</li>
+                            </ul>
+                            <p class="project-evidence">Local browser checks covered navigation, detail updates, and HTTP 404 and 503 responses.</p>
+                            <ul class="project-links" aria-label="React dashboard resources">
+                                <li><a class="project-link" href="https://github.com/Cris0607/react-contacts-dashboard/tree/ae8b417dd6b47ed3d7db3ea9899b4a05e05081e2">Published React source <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/react-contact-detail.webp">Contact detail <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 05 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">05</span>
-
-                            <div class="project-visual-content">
-                                <span>JAVA</span>
-                                <strong>Virtual Wallet</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card" aria-labelledby="angular-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/angular-contacts.webp" width="870" height="577" loading="lazy" decoding="async" alt="Angular contact table listing sample contact IDs, names, and email addresses">
+                            <figcaption>REST contact table with fictitious records.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">05</span>
-                                <span class="project-type">OBJECT-ORIENTED PROGRAMMING</span>
-                            </div>
-
-                            <h3>Virtual Wallet</h3>
-
-                            <p>
-                                Java project focused on applying object-oriented
-                                programming principles through the development
-                                of a virtual wallet system.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Java</span>
-                                <span>OOP</span>
-                                <span>IntelliJ IDEA</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/BilleteraVirtualPoo"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                            >
-                                View Repository
-                                <span>↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="angular-title">Angular Contacts Dashboard</h3>
+                            <p class="project-summary">A single-page dashboard for browsing a REST contact list.</p>
+                            <p>I built the Angular list and reusable row, and added distinct loading, empty, and error states using signals.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>Angular</li><li>TypeScript</li><li>RxJS</li><li>Bootstrap</li><li>Vitest</li>
+                            </ul>
+                            <p class="project-evidence">Eight passing tests cover the dashboard, including list states and the required row input.</p>
+                            <ul class="project-links" aria-label="Angular dashboard resources">
+                                <li><a class="project-link" href="https://github.com/Cris0607/angular-contacts-dashboard/tree/3e656ad3271827fc53919df71666b6daed39fe5f">Published Angular dashboard source <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 06 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">06</span>
-
-                            <div class="project-visual-content">
-                                <span>GAME DEVELOPMENT</span>
-                                <strong>Unity Project</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card project-wide" aria-labelledby="restaurant-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/restaurant-menu.webp" width="870" height="506" loading="lazy" decoding="async" alt="Restaurant menu and order form with an example order displayed in the table">
+                            <figcaption>Menu and a fictitious order in the browser.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">06</span>
-                                <span class="project-type">GAME DEVELOPMENT</span>
-                            </div>
-
-                            <h3>Unity Project</h3>
-
-                            <p>
-                                Academic project developed with Unity to explore
-                                interactive applications, game development and
-                                real-time environments.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Unity</span>
-                                <span>Game Development</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/ProyectoUnity"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                            >
-                                View Repository
-                                <span>↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="restaurant-title">Restaurant Website</h3>
+                            <p class="project-summary">An interactive menu with a lightweight, browser-only order form.</p>
+                            <p>I built the dynamic menu, added order entry and validation, and render the resulting rows as text through DOM APIs.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li>
+                            </ul>
+                            <p class="project-evidence">Browser checks verified valid orders, rejected quantities, and literal rendering of HTML-like input.</p>
+                            <ul class="project-links" aria-label="Restaurant website resources">
+                                <li><a class="project-link" href="https://github.com/Cris0607/restaurante-web/tree/fcd1e1661f8330d578a366a078407a2f886d1402">Published restaurant source <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
                     </article>
-
                 </div>
-
             </div>
         </section>
 
 
-        <section class="section experience-section" id="experience">
+        <section class="section experience-section" id="experience" tabindex="-1">
             <div class="container">
-
                 <div class="experience-header">
-
                     <div class="section-heading">
                         <p class="section-label">CAREER</p>
                         <h2 class="section-title">Experience</h2>
                     </div>
 
                     <p class="experience-intro">
-                        Professional experience where I have been able to apply
-                        technical knowledge in real-world environments and continue
-                        developing my problem-solving skills.
+                        Enterprise IT support, infrastructure, and application operations.
                     </p>
-
                 </div>
-
 
                 <div class="experience-timeline">
-
                     <article class="experience-item">
-
-                        <div class="experience-marker">
-                            <span></span>
-                        </div>
-
-
-                        <div class="experience-date">
-                            <span>2026 — PRESENT</span>
-                        </div>
-
+                        <div class="experience-marker" aria-hidden="true"><span></span></div>
+                        <div class="experience-date"><time datetime="2026">2026</time></div>
 
                         <div class="experience-card">
-
-                            <div class="experience-card-top">
-
-                                <div>
-                                    <p class="experience-role-label">
-                                        SYSTEMS INTERNSHIP
-                                    </p>
-
-                                    <h3>Systems Intern</h3>
-
-                                    <p class="experience-company">
-                                        Fortius Cía. Ltda.
-                                    </p>
-                                </div>
-
-                                <span class="experience-status">
-                                    Current
-                                </span>
-
-                            </div>
-
-
-                            <p class="experience-description">
-                                Supporting technical activities related to systems,
-                                data validation, incident analysis and documentation
-                                while gaining experience in real-world technology
-                                operations and business environments.
-                            </p>
-
+                            <header class="experience-card-top">
+                                <h3>Systems Intern</h3>
+                                <p class="experience-company">Fortius Cía. Ltda.</p>
+                            </header>
 
                             <div class="experience-points">
-
-                                <div>
-                                    <span>01</span>
-
+                                <section>
+                                    <h4>IT Support &amp; Infrastructure</h4>
                                     <p>
-                                        Assisted with technical analysis and
-                                        troubleshooting of system-related incidents.
+                                        Configured workstations and troubleshot Windows, hardware, and software issues.
+                                        Supported network connectivity and shared resources involving NAS, SMB, DNS,
+                                        and firewalls.
                                     </p>
-                                </div>
+                                </section>
 
-
-                                <div>
-                                    <span>02</span>
-
+                                <section>
+                                    <h4>Identity &amp; Access Management</h4>
                                     <p>
-                                        Worked with data validation and comparison
-                                        processes across different information sources.
+                                        Under supervision, created, updated, and disabled Active Directory accounts,
+                                        reset passwords, managed groups and permissions, and joined workstations to
+                                        the domain.
                                     </p>
-                                </div>
+                                </section>
 
-
-                                <div>
-                                    <span>03</span>
-
+                                <section>
+                                    <h4>Cloud &amp; Information Security</h4>
                                     <p>
-                                        Supported technical documentation and analysis
-                                        of application and integration workflows.
+                                        Worked with Microsoft Azure and supported activities related to implementing
+                                        ISO/IEC 27001. Helped review access and credentials, assess risks, and apply
+                                        security practices.
                                     </p>
-                                </div>
+                                </section>
 
-
-                                <div>
-                                    <span>04</span>
-
+                                <section>
+                                    <h4>Systems Integration &amp; Application Support</h4>
                                     <p>
-                                        Gained exposure to professional infrastructure,
-                                        cloud services and enterprise technology
-                                        environments.
+                                        Investigated integrations through APIs, logs, tokens, XML files, and SFTP
+                                        transfers. Analyzed queues, retries, and communication failures, tested
+                                        technical requirements, and coordinated incident follow-up with vendors.
                                     </p>
-                                </div>
+                                </section>
 
+                                <section>
+                                    <h4>Data Validation &amp; Reporting</h4>
+                                    <p>
+                                        Compared and reconciled data and validated transactions using CSV and Excel
+                                        (XLSX) files. Identified discrepancies and prepared technical reports.
+                                    </p>
+                                </section>
+
+                                <section>
+                                    <h4>IT Asset Management &amp; Automation</h4>
+                                    <p>
+                                        Documented hardware and software inventories, including specifications and serial numbers.
+                                        Tracked equipment assignments and retirements, and automated workstation inventory collection.
+                                    </p>
+                                </section>
+
+                                <section>
+                                    <h4>Technical Documentation</h4>
+                                    <p>
+                                        Documented workflows and tracked progress, requirements, incidents, and risks.
+                                        Analyzed processes and proposed improvements.
+                                    </p>
+                                </section>
                             </div>
-
-
-                            <div class="experience-technologies">
-                                <span>Systems Analysis</span>
-                                <span>Data Validation</span>
-                                <span>Technical Documentation</span>
-                                <span>Cloud Environment</span>
-                            </div>
-
                         </div>
-
                     </article>
-
                 </div>
-
             </div>
         </section>
 
 
-        <section class="section contact-section" id="contact">
+        <section class="section credentials-section" id="credentials" tabindex="-1" aria-labelledby="credentials-title">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 class="section-title" id="credentials-title">Training &amp; Credentials</h2>
+                    <p class="credentials-intro">AWS Academy course completion and verified training badges.</p>
+                </div>
+                <div class="credentials-grid">
+                    <article class="credential-card" aria-labelledby="cloud-developing-title">
+                        <img class="credential-badge" src="assets/certifications/aws-academy-cloud-developing-badge.png" width="601" height="601" loading="lazy" decoding="async" alt="">
+                        <div class="credential-content">
+                            <h3 id="cloud-developing-title">AWS Academy Graduate — Cloud Developing — Training Badge</h3>
+                            <p class="credential-issuer">Amazon Web Services</p>
+                            <dl class="credential-details">
+                                <div><dt>Issued</dt><dd><time datetime="2026-11-22">November 22, 2026</time></dd></div>
+                                <div><dt>Training</dt><dd>40 hours</dd></div>
+                            </dl>
+                            <ul class="project-links" aria-label="Cloud Developing credential links">
+                                <li><a class="project-link" href="assets/certifications/aws-academy-cloud-developing-certificate.pdf" aria-label="View Certificate (PDF) for Cloud Developing">View Certificate <span>(PDF)</span></a></li>
+                                <li><a class="project-link" href="https://www.credly.com/go/wigiZeiz" aria-label="Verify Credential for Cloud Developing on Credly">Verify Credential <span aria-hidden="true">↗</span></a></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="credential-card" aria-labelledby="cloud-web-application-builder-title">
+                        <img class="credential-badge" src="assets/certifications/aws-academy-cloud-web-application-builder-badge.png" width="601" height="601" loading="lazy" decoding="async" alt="">
+                        <div class="credential-content">
+                            <h3 id="cloud-web-application-builder-title">AWS Academy Graduate — Cloud Web Application Builder — Training Badge</h3>
+                            <p class="credential-issuer">Amazon Web Services</p>
+                            <dl class="credential-details">
+                                <div><dt>Issued</dt><dd><time datetime="2026-11-22">November 22, 2026</time></dd></div>
+                                <div><dt>Training</dt><dd>12 hours</dd></div>
+                            </dl>
+                            <ul class="project-links" aria-label="Cloud Web Application Builder credential links">
+                                <li><a class="project-link" href="assets/certifications/aws-academy-cloud-web-application-builder-certificate.pdf" aria-label="View Certificate (PDF) for Cloud Web Application Builder">View Certificate <span>(PDF)</span></a></li>
+                                <li><a class="project-link" href="https://www.credly.com/go/O78to1v3" aria-label="Verify Credential for Cloud Web Application Builder on Credly">Verify Credential <span aria-hidden="true">↗</span></a></li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section contact-section" id="contact" tabindex="-1">
             <div class="container">
 
                 <div class="contact-content">
@@ -909,14 +839,11 @@
                     <p class="section-label">GET IN TOUCH</p>
 
                     <h2 class="contact-title">
-                        Let's build something
-                        <span>great together.</span>
+                        Contact <span>Cristhian</span>
                     </h2>
 
                     <p class="contact-description">
-                        I'm always open to connecting, discussing technology,
-                        collaborating on interesting projects and exploring
-                        new professional opportunities.
+                        Get in touch about software development, IT infrastructure, or systems integration.
                     </p>
 
                     <a
@@ -924,7 +851,7 @@
                         class="btn btn-primary contact-button"
                     >
                         Send me an email
-                        <span>↗</span>
+                        <span aria-hidden="true">↗</span>
                     </a>
 
                 </div>
@@ -942,7 +869,7 @@
                             <h3>crisgs0607@gmail.com</h3>
                         </div>
 
-                        <span class="contact-arrow">↗</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
                     </a>
 
 
@@ -955,10 +882,10 @@
                     >
                         <div>
                             <span class="contact-card-label">LINKEDIN</span>
-                            <h3>Connect with me</h3>
+                            <h3>Cristhian Guamán</h3>
                         </div>
 
-                        <span class="contact-arrow">↗</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
                     </a>
 
 
@@ -974,7 +901,7 @@
                             <h3>@Cris0607</h3>
                         </div>
 
-                        <span class="contact-arrow">↗</span>
+                        <span class="contact-arrow" aria-hidden="true">↗</span>
                     </a>
 
                 </div>
@@ -995,7 +922,7 @@
     </footer>
 
 
-    <script src="js/app.js"></script>
+    <script src="js/app.js" defer></script>
 
 </body>
 </html>
