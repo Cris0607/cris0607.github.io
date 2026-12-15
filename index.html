@@ -479,321 +479,135 @@
         </section>
 
 
-        <section class="section projects-section" id="projects" tabindex="-1">
+        <section class="section projects-section" id="projects" tabindex="-1" aria-labelledby="projects-title">
             <div class="container">
-
-                <div class="projects-header">
-
-                    <div class="section-heading">
-                        <p class="section-label">SELECTED WORK</p>
-                        <h2 class="section-title">Featured Projects</h2>
-                    </div>
-
-                    <p class="projects-intro">
-                        A selection of academic and personal projects where I have
-                        explored software development, web technologies, mobile
-                        applications and infrastructure.
-                    </p>
-
+                <div class="section-heading">
+                    <h2 class="section-title" id="projects-title">Featured Projects</h2>
                 </div>
-
 
                 <div class="projects-grid">
-
-                    <!-- Project 01 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">01</span>
-
-                            <div class="project-visual-content">
-                                <span>INVENTORY</span>
-                                <strong>Inventory System</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card project-lead" aria-labelledby="album-title">
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">01</span>
-                                <span class="project-type">WEB APPLICATION</span>
-                            </div>
-
-                            <h3>Inventory System</h3>
-
-                            <p>
-                                Web-based inventory management project developed
-                                to explore application development, backend services
-                                and containerized environments.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Node.js</span>
-                                <span>Express</span>
-                                <span>Docker</span>
-                                <span>HTML</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/inventario"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                                aria-label="View repository for Inventory System"
-                            >
-                                View Repository
-                                <span aria-hidden="true">↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="album-title">Photo Album</h3>
+                            <p class="project-summary">A full-stack photo library for browsing, finding, and organizing images.</p>
+                            <p>I built the Angular gallery and NestJS API, including search, pagination, photo and album CRUD, and JWT authorization with role and ownership checks.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>Angular</li><li>TypeScript</li><li>NestJS</li><li>PostgreSQL</li><li>TypeORM</li>
+                            </ul>
+                            <p class="project-evidence">Verified with unit tests, PostgreSQL end-to-end tests, and browser integration. The API exposes an OpenAPI specification.</p>
+                            <ul class="project-links" aria-label="Photo Album resources">
+                                <li><a class="project-link" href="https://github.com/Cris0607/angular-album-web/tree/1541088ef6c0f69bb71538344d44955439a27b56">Frontend repository <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/album-gallery-page-2.webp">Gallery page 2 <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/album-upload.webp">Photo form <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/album-swagger.webp">Swagger UI capture <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
+                        <figure class="project-media">
+                            <img src="assets/projects/album-gallery.webp" width="1160" height="1079" loading="lazy" decoding="async" alt="Photo Album gallery with illustrated sample photos, search, and pagination controls">
+                            <figcaption>Gallery with synthetic images from a local PostgreSQL test database.</figcaption>
+                        </figure>
                     </article>
 
-
-                    <!-- Project 02 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">02</span>
-
-                            <div class="project-visual-content">
-                                <span>WEB</span>
-                                <strong>Restaurant Website</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card" aria-labelledby="tasks-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/distributed-tasks.webp" width="870" height="585" loading="lazy" decoding="async" alt="Task dashboard showing four example tasks with status labels and edit and delete actions">
+                            <figcaption>Task list connected to a simulated API.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">02</span>
-                                <span class="project-type">WEB DEVELOPMENT</span>
-                            </div>
-
-                            <h3>Restaurant Website</h3>
-
-                            <p>
-                                Modern restaurant website currently being developed
-                                as part of my Web Application Development coursework.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/restaurante-web"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                                aria-label="View repository for Restaurant Website"
-                            >
-                                View Repository
-                                <span aria-hidden="true">↗</span>
-                            </a>
-
+                            <p class="project-type">Collaborative academic project</p>
+                            <h3 id="tasks-title">Distributed Task Management</h3>
+                            <p class="project-summary">A browser client for maintaining shared tasks and updating their status.</p>
+                            <p>I built the frontend, packaged it with Nginx and Docker, and authored its Kubernetes resources. The browser reads the API endpoint from runtime configuration.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>JavaScript</li><li>Nginx</li><li>Docker</li><li>Kubernetes</li>
+                            </ul>
+                            <p class="project-evidence">Verified browser CRUD against a simulated API and rendered the Kubernetes manifests locally.</p>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 03 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">03</span>
-
-                            <div class="project-visual-content">
-                                <span>MOBILE</span>
-                                <strong>Mobile Application</strong>
+                    <article class="project-card" aria-labelledby="microservices-title">
+                        <figure class="project-media">
+                            <div class="service-diagram" aria-hidden="true">
+                                <div class="service-node service-reports"><strong>Reports</strong><span>HTTP aggregation</span></div>
+                                <div class="service-pair">
+                                    <div class="service-node"><strong>Courses</strong><span>Express API</span></div>
+                                    <div class="service-node"><strong>Students</strong><span>Express API</span></div>
+                                </div>
+                                <div class="service-node service-database"><strong>MongoDB</strong><span>Course storage</span></div>
                             </div>
-                        </div>
-
+                            <figcaption>Reports calls Courses and Students over HTTP. Courses stores its records in MongoDB.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">03</span>
-                                <span class="project-type">MOBILE DEVELOPMENT</span>
-                            </div>
-
-                            <h3>Mobile Application</h3>
-
-                            <p>
-                                Academic Android application created to practice
-                                mobile development concepts and Java-based
-                                application design.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Java</span>
-                                <span>Android Studio</span>
-                                <span>Android</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/ProyectoAppMobil"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                                aria-label="View repository for Mobile Application"
-                            >
-                                View Repository
-                                <span aria-hidden="true">↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic lab</p>
+                            <h3 id="microservices-title">Docker Compose Microservices</h3>
+                            <p class="project-summary">A reporting service that consolidates course and student data from separate APIs.</p>
+                            <p>I implemented the three Express services, connected Courses to MongoDB through Mongoose, and configured the Compose network and database health check.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>Node.js</li><li>Express</li><li>MongoDB</li><li>Mongoose</li><li>Docker Compose</li>
+                            </ul>
+                            <p class="project-evidence">Verified HTTP 503 during a Courses outage and HTTP 200 with preserved data after recovery.</p>
+                            <ul class="project-links" aria-label="Microservices resources">
+                                <li><a class="project-link" href="assets/projects/microservices-summary.png">API response capture <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 04 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">04</span>
-
-                            <div class="project-visual-content">
-                                <span>FULL STACK</span>
-                                <strong>Laravel Web Project</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card" aria-labelledby="react-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/react-contacts.webp" width="870" height="585" loading="lazy" decoding="async" alt="React contact directory with sample names, emails, and links to individual contacts">
+                            <figcaption>Contact list populated from simulated REST responses.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">04</span>
-                                <span class="project-type">WEB APPLICATION</span>
-                            </div>
-
-                            <h3>Laravel Web Project</h3>
-
-                            <p>
-                                Web development project created while learning
-                                server-side application development and the
-                                Laravel ecosystem.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Laravel</span>
-                                <span>PHP</span>
-                                <span>Blade</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/LenguajesWebProyectos"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                                aria-label="View repository for Laravel Web Project"
-                            >
-                                View Repository
-                                <span aria-hidden="true">↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="react-title">React Contacts Dashboard</h3>
+                            <p class="project-summary">A contact directory with a shareable route for each contact.</p>
+                            <p>I built reusable list and row components, integrated a REST API, and added route-driven details with loading and error feedback.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>React</li><li>TypeScript</li><li>Vite</li><li>Bootstrap</li>
+                            </ul>
+                            <p class="project-evidence">Verified navigation, detail updates, and HTTP 404 and 503 responses in the browser.</p>
+                            <ul class="project-links" aria-label="React dashboard resources">
+                                <li><a class="project-link" href="https://github.com/Cris0607/react-contacts-dashboard/tree/b95912c8af4966367fc5de662386afc4ac49d540">React repository <span aria-hidden="true">↗</span></a></li>
+                                <li><a class="project-link" href="assets/projects/react-contact-detail.webp">Contact detail <span aria-hidden="true">↗</span></a></li>
+                            </ul>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 05 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">05</span>
-
-                            <div class="project-visual-content">
-                                <span>JAVA</span>
-                                <strong>Virtual Wallet</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card" aria-labelledby="angular-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/angular-contacts.webp" width="870" height="577" loading="lazy" decoding="async" alt="Angular contact table listing sample contact IDs, names, and email addresses">
+                            <figcaption>REST contact table with fictitious records.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">05</span>
-                                <span class="project-type">OBJECT-ORIENTED PROGRAMMING</span>
-                            </div>
-
-                            <h3>Virtual Wallet</h3>
-
-                            <p>
-                                Java project focused on applying object-oriented
-                                programming principles through the development
-                                of a virtual wallet system.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Java</span>
-                                <span>OOP</span>
-                                <span>IntelliJ IDEA</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/BilleteraVirtualPoo"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                                aria-label="View repository for Virtual Wallet"
-                            >
-                                View Repository
-                                <span aria-hidden="true">↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="angular-title">Angular Contacts Dashboard</h3>
+                            <p class="project-summary">A single-page dashboard for browsing a REST contact list.</p>
+                            <p>I built the Angular list and reusable row, and added distinct loading, empty, and error states using signals.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>Angular</li><li>TypeScript</li><li>RxJS</li><li>Bootstrap</li><li>Vitest</li>
+                            </ul>
+                            <p class="project-evidence">Eight passing tests cover the dashboard, including list states and the required row input.</p>
                         </div>
-
                     </article>
 
-
-                    <!-- Project 06 -->
-                    <article class="project-card">
-
-                        <div class="project-visual">
-                            <span class="project-visual-number">06</span>
-
-                            <div class="project-visual-content">
-                                <span>GAME DEVELOPMENT</span>
-                                <strong>Unity Project</strong>
-                            </div>
-                        </div>
-
+                    <article class="project-card project-wide" aria-labelledby="restaurant-title">
+                        <figure class="project-media">
+                            <img src="assets/projects/restaurant-menu.webp" width="870" height="506" loading="lazy" decoding="async" alt="Restaurant menu and order form with an example order displayed in the table">
+                            <figcaption>Menu and a fictitious order in the browser.</figcaption>
+                        </figure>
                         <div class="project-content">
-
-                            <div class="project-top">
-                                <span class="project-number">06</span>
-                                <span class="project-type">GAME DEVELOPMENT</span>
-                            </div>
-
-                            <h3>Unity Project</h3>
-
-                            <p>
-                                Academic project developed with Unity to explore
-                                interactive applications, game development and
-                                real-time environments.
-                            </p>
-
-                            <div class="project-technologies">
-                                <span>Unity</span>
-                                <span>Game Development</span>
-                            </div>
-
-                            <a
-                                href="https://github.com/Cris0607/ProyectoUnity"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="project-link"
-                                aria-label="View repository for Unity Project"
-                            >
-                                View Repository
-                                <span aria-hidden="true">↗</span>
-                            </a>
-
+                            <p class="project-type">Individual academic project</p>
+                            <h3 id="restaurant-title">Restaurant Website</h3>
+                            <p class="project-summary">An interactive menu with a lightweight, browser-only order form.</p>
+                            <p>I built the dynamic menu, added order entry and validation, and render the resulting rows as text through DOM APIs.</p>
+                            <ul class="project-technologies" aria-label="Technologies">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li>
+                            </ul>
+                            <p class="project-evidence">Browser checks verified valid orders, rejected quantities, and literal rendering of HTML-like input.</p>
                         </div>
-
                     </article>
-
                 </div>
-
             </div>
         </section>
 
@@ -871,8 +685,8 @@
                                     <h4>IT Asset Management &amp; Automation</h4>
                                     <p>
                                         Recorded hardware, software, specifications, and serial numbers, and tracked
-                                        equipment assignments and retirements. Built InventarioPC, a Windows inventory
-                                        automation tool using C# and .NET 10.
+                                        equipment assignments and retirements, and automated collection of workstation
+                                        inventory information.
                                     </p>
                                 </section>
 
