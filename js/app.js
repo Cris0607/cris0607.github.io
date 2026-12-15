@@ -134,7 +134,7 @@ function initNavigationState() {
 }
 
 function initScrollReveal() {
-    if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (typeof IntersectionObserver !== "function" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         return;
     }
 

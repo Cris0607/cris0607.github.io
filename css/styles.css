@@ -12,6 +12,8 @@
 ================================ */
 
 :root {
+    color-scheme: dark;
+
     --background: #07090d;
 
     --text-primary: #f5f7fa;
@@ -1740,8 +1742,6 @@ ul {
 /* Mobile menu button */
 
 .menu-toggle {
-    display: none;
-
     width: 44px;
     height: 44px;
 
@@ -1831,6 +1831,10 @@ ul {
         justify-self: center;
     }
 
+    .tech-two {
+        top: 27%;
+    }
+
     .skills-header,
     .projects-header,
     .experience-header {
@@ -1866,10 +1870,6 @@ ul {
 
     .nav-links a::after {
         bottom: 3px;
-    }
-
-    .navbar.is-enhanced .menu-toggle:not([hidden]) {
-        display: block;
     }
 
     html.nav-open {
