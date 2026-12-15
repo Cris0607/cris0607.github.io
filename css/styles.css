@@ -905,6 +905,8 @@ ul {
     grid-template-columns: minmax(0, 1fr);
     align-content: center;
     gap: 1rem;
+    width: 100%;
+    min-width: 0;
     min-height: 12rem;
     aspect-ratio: 870 / 585;
     padding: clamp(0.7rem, 3vw, 1.75rem);
@@ -1606,6 +1608,16 @@ ul {
     from {
         opacity: 0;
         translate: 0 -0.4rem;
+    }
+}
+
+@media (forced-colors: active) {
+    .hero h1 span,
+    .hero-core-logo,
+    .contact-title span {
+        background: none;
+        color: CanvasText;
+        -webkit-text-fill-color: currentColor;
     }
 }
 
