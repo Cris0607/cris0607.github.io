@@ -153,7 +153,33 @@ function initScrollReveal() {
     for (const target of targets) observer.observe(target);
 }
 
-for (const initialize of [initMobileNavigation, initNavigationState, initScrollReveal]) {
+function initHeroMotion() {
+    const visual = document.querySelector(".hero-visual");
+    const toggle = visual?.querySelector(".hero-motion-toggle");
+    if (!toggle) return;
+
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let paused = false;
+
+    function syncMotion() {
+        if (reduced.matches) {
+            delete visual.dataset.motion;
+        } else {
+            visual.dataset.motion = paused ? "paused" : "running";
+        }
+        toggle.hidden = reduced.matches;
+        toggle.textContent = paused ? "Resume motion" : "Pause motion";
+    }
+
+    toggle.addEventListener("click", () => {
+        paused = !paused;
+        syncMotion();
+    });
+    reduced.addEventListener("change", syncMotion);
+    syncMotion();
+}
+
+for (const initialize of [initMobileNavigation, initNavigationState, initScrollReveal, initHeroMotion]) {
     try {
         initialize();
     } catch (error) {
