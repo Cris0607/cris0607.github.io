@@ -11,17 +11,18 @@
 
 :root {
     --background: #07090d;
-    --background-secondary: #0d1117;
 
     --text-primary: #f5f7fa;
     --text-secondary: #9ba3af;
 
     --accent: #6c63ff;
     --accent-light: #8b85ff;
+    --accent-button: #584be2;
 
     --border: rgba(255, 255, 255, 0.08);
 
     --container-width: 1180px;
+    --header-height: 76px;
 }
 
 
@@ -37,6 +38,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-block-start: calc(var(--header-height) + 1rem);
 }
 
 body {
@@ -46,8 +48,6 @@ body {
     color: var(--text-primary);
 
     line-height: 1.6;
-
-    overflow-x: hidden;
 }
 
 a {
@@ -57,6 +57,27 @@ a {
 
 ul {
     list-style: none;
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 1100;
+    inset-block-start: 0.75rem;
+    inset-inline-start: 0.75rem;
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    color: white;
+    background: var(--accent-button);
+    translate: 0 calc(-100% - 1rem);
+}
+
+.skip-link:focus {
+    translate: 0;
 }
 
 
@@ -76,12 +97,8 @@ ul {
 ================================ */
 
 .header {
-    position: fixed;
-
+    position: sticky;
     top: 0;
-    left: 0;
-
-    width: 100%;
 
     z-index: 1000;
 
@@ -94,7 +111,7 @@ ul {
 
 
 .navbar {
-    height: 76px;
+    min-height: var(--header-height);
 
     display: flex;
     align-items: center;
@@ -119,7 +136,12 @@ ul {
 
 .nav-links {
     display: flex;
-    gap: 2rem;
+    gap: clamp(0.85rem, 2.5vw, 2rem);
+}
+
+.nav-links[hidden],
+.menu-toggle[hidden] {
+    display: none;
 }
 
 .nav-links a {
@@ -133,7 +155,7 @@ ul {
     transition: 0.3s ease;
 }
 
-.nav-links a:hover {
+.nav-links a:is(:hover, :focus-visible, [aria-current]) {
     color: var(--text-primary);
 }
 
@@ -153,7 +175,7 @@ ul {
     transition: width 0.3s ease;
 }
 
-.nav-links a:hover::after {
+.nav-links a:is(:hover, :focus-visible, [aria-current])::after {
     width: 100%;
 }
 
@@ -165,26 +187,23 @@ ul {
 .hero {
     position: relative;
 
-    min-height: 100vh;
-
+    isolation: isolate;
+    min-height: calc(100svh - var(--header-height));
     display: flex;
     align-items: center;
-
-    padding-top: 76px;
-
-    overflow: hidden;
+    padding-block: clamp(2.25rem, 6vh, 5rem);
 }
 
 .hero-layout {
     display: grid;
 
     grid-template-columns:
-        minmax(0, 1.2fr)
-        minmax(350px, 0.8fr);
+        minmax(0, 1.25fr)
+        minmax(0, 0.85fr);
 
     align-items: center;
 
-    gap: 5rem;
+    gap: clamp(2rem, 5vw, 4.5rem);
 }
 
 .hero-content {
@@ -208,13 +227,10 @@ ul {
 
 
 .hero h1 {
-    font-size: clamp(3rem, 7vw, 6rem);
-
-    line-height: 1;
-
-    letter-spacing: -4px;
-
-    max-width: 1000px;
+    font-size: clamp(2.5rem, 6.5vw, 5.65rem);
+    line-height: 1.02;
+    letter-spacing: -0.045em;
+    overflow-wrap: anywhere;
 }
 
 
@@ -263,6 +279,7 @@ ul {
 
 .hero-buttons {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
 
     margin-top: 2.5rem;
@@ -287,7 +304,7 @@ ul {
 
 
 .btn-primary {
-    background: var(--accent);
+    background: var(--accent-button);
     color: white;
 }
 
@@ -320,8 +337,9 @@ ul {
 .hero-visual {
     position: relative;
 
-    width: 420px;
-    height: 420px;
+    width: min(100%, 26.25rem);
+    aspect-ratio: 1;
+    container-type: inline-size;
 
     justify-self: end;
 
@@ -336,8 +354,10 @@ ul {
 .hero-core {
     position: relative;
 
-    width: 235px;
-    height: 235px;
+    width: 62%;
+    aspect-ratio: 1;
+    padding: 0.55rem;
+    text-align: center;
 
     display: flex;
     flex-direction: column;
@@ -367,7 +387,7 @@ ul {
 
 
 .hero-core-logo {
-    font-size: 3.5rem;
+    font-size: clamp(2.35rem, 13cqi, 3.5rem);
 
     font-weight: 800;
 
@@ -396,7 +416,7 @@ ul {
 
     font-weight: 700;
 
-    letter-spacing: 0.14rem;
+    letter-spacing: 0.12em;
 }
 
 
@@ -421,22 +441,17 @@ ul {
 
 
 .orbit-one {
-    width: 350px;
-    height: 350px;
-
-    animation: rotateOrbit 18s linear infinite;
+    width: 83%;
+    aspect-ratio: 1;
 }
 
 
 .orbit-two {
-    width: 420px;
-    height: 420px;
-
+    width: 100%;
+    aspect-ratio: 1;
     border-style: dashed;
-
     opacity: 0.6;
-
-    animation: rotateOrbitReverse 25s linear infinite;
+    animation: orbitIn 1.8s ease-out both;
 }
 
 
@@ -466,27 +481,27 @@ ul {
 
     z-index: 4;
 
-    animation: floatingTech 4s ease-in-out infinite;
+    animation: floatingTech 3s ease-in-out;
 }
 
 
 .tech-one {
-    top: 55px;
-    left: -10px;
+    top: 13%;
+    left: 0;
 }
 
 
 .tech-two {
-    right: -30px;
-    top: 165px;
+    right: 0;
+    top: 39%;
 
     animation-delay: 0.7s;
 }
 
 
 .tech-three {
-    left: 20px;
-    bottom: 35px;
+    left: 5%;
+    bottom: 8%;
 
     animation-delay: 1.4s;
 }
@@ -494,27 +509,12 @@ ul {
 
 /* Animations */
 
-@keyframes rotateOrbit {
+@keyframes orbitIn {
     from {
-        transform: rotate(0deg);
-    }
-
-    to {
-        transform: rotate(360deg);
+        opacity: 0.2;
+        scale: 0.94;
     }
 }
-
-
-@keyframes rotateOrbitReverse {
-    from {
-        transform: rotate(360deg);
-    }
-
-    to {
-        transform: rotate(0deg);
-    }
-}
-
 
 @keyframes floatingTech {
 
@@ -534,22 +534,10 @@ ul {
 .hero-glow {
     position: absolute;
 
-    width: 700px;
-    height: 700px;
-
-    right: -250px;
-    top: 5%;
-
-    border-radius: 50%;
-
-    background:
-        radial-gradient(
-            circle,
-            rgba(108, 99, 255, 0.25),
-            transparent 65%
-        );
-
-    filter: blur(20px);
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(ellipse at 90% 48%, rgba(108, 99, 255, 0.19), transparent 56%);
 }
 
 
@@ -558,7 +546,7 @@ ul {
 ================================ */
 
 .section {
-    padding: 120px 0;
+    padding-block: clamp(3.5rem, 9vw, 7.5rem);
 
     border-top: 1px solid var(--border);
 }
@@ -599,7 +587,7 @@ ul {
         minmax(0, 1.1fr)
         minmax(320px, 0.9fr);
 
-    gap: 6rem;
+    gap: clamp(2.25rem, 7vw, 6rem);
 
     align-items: start;
 }
@@ -1700,7 +1688,12 @@ ul {
 }
 
 
+.contact-card > div {
+    min-width: 0;
+}
+
 .contact-card h3 {
+    overflow-wrap: anywhere;
     font-size: 0.95rem;
     font-weight: 600;
 }
@@ -1741,22 +1734,13 @@ ul {
    Navigation enhancements
 ================================ */
 
-.nav-links a.active {
-    color: var(--text-primary);
-}
-
-.nav-links a.active::after {
-    width: 100%;
-}
-
-
 /* Mobile menu button */
 
 .menu-toggle {
     display: none;
 
-    width: 42px;
-    height: 42px;
+    width: 44px;
+    height: 44px;
 
     padding: 10px;
 
@@ -1789,15 +1773,15 @@ ul {
 
 /* Animated hamburger */
 
-.menu-toggle.active span:nth-child(1) {
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
 }
 
-.menu-toggle.active span:nth-child(2) {
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
     opacity: 0;
 }
 
-.menu-toggle.active span:nth-child(3) {
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
 }
 
@@ -1813,242 +1797,211 @@ ul {
    Scroll Reveal
 ================================ */
 
-.reveal {
-    opacity: 0;
-
-    transform: translateY(28px);
-
-    transition:
-        opacity 0.7s ease,
-        transform 0.7s ease;
+.reveal-enter {
+    animation: revealIn 0.55s ease-out;
 }
 
-
-.reveal.visible {
-    opacity: 1;
-
-    transform: translateY(0);
-}
-
-
-/* Preserve hover effects after reveal animation */
-
-.about-card.reveal.visible:hover {
-    transform: translateY(-4px);
-}
-
-.skill-card.reveal.visible:hover {
-    transform: translateY(-5px);
-}
-
-.project-card.reveal.visible:hover {
-    transform: translateY(-6px);
-}
-
-.contact-card.reveal.visible:hover {
-    transform: translateY(-5px);
+@keyframes revealIn {
+    from {
+        translate: 0 0.65rem;
+    }
 }
 
 /* ================================
    Responsive
 ================================ */
 
-@media (max-width: 768px) {
-
-    .menu-toggle {
-        display: block;
-
-        position: relative;
-
-        z-index: 1002;
-    }
-
-
-    .nav-links {
-        position: fixed;
-
-        top: 76px;
-        left: 0;
-
-        width: 100%;
-        height: calc(100vh - 76px);
-
-        display: flex;
-        flex-direction: column;
-
-        align-items: center;
-        justify-content: center;
-
-        gap: 2rem;
-
-        background: rgba(7, 9, 13, 0.98);
-
-        backdrop-filter: blur(20px);
-
-        opacity: 0;
-        visibility: hidden;
-
-        transform: translateY(-15px);
-
-        transition:
-            opacity 0.3s ease,
-            visibility 0.3s ease,
-            transform 0.3s ease;
-    }
-
-
-    .nav-links.open {
-        opacity: 1;
-        visibility: visible;
-
-        transform: translateY(0);
-    }
-
-
-    .nav-links a {
-        font-size: 1.3rem;
-    }
-
-    .hero h1 {
-        letter-spacing: -2px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .about-grid {
-    grid-template-columns: 1fr;
-    gap: 3rem;
-    }
-
-    .about-content .about-highlight {
-    font-size: 1.15rem;
-    }
-
-    .skills-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-    }
-
-    .skills-grid {
-    grid-template-columns: 1fr;
-    }
-
-    .skill-card-full {
-    grid-column: auto;
-    }
-
-    .skill-card {
-    min-height: auto;
-    }
-
-    .projects-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-    }
-
-    .projects-grid {
-    grid-template-columns: 1fr;
-    }
-
-    .project-visual {
-    height: 190px;
-    }
-
-    .project-content > p {
-    min-height: auto;
-    }
-
-    .experience-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-    }
-
-    .experience-item {
-    grid-template-columns: 20px 1fr;
-    gap: 1rem;
-    }
-
-    .experience-date {
-    grid-column: 2;
-    }
-
-    .experience-card {
-    grid-column: 2;
-    padding: 1.5rem;
-    }
-
-    .experience-card-top {
-    flex-direction: column;
-    }
-
-    .experience-points {
-    grid-template-columns: 1fr;
-    }
-
-    .contact-title {
-    letter-spacing: -2px;
-    }
-
+@media (max-width: 1024px) {
     .contact-links {
-    grid-template-columns: 1fr;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
     }
+}
 
-    .contact-card {
-    min-height: 120px;
-    }
-
-    .hero-layout {
-        grid-template-columns: 1fr;
-        gap: 3rem;
+@media (max-width: 880px) {
+    .hero-layout,
+    .about-grid {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .hero-visual {
-        width: 300px;
-        height: 300px;
-
+        width: min(100%, 20rem);
         justify-self: center;
-
-        margin-bottom: 2rem;
     }
 
-    .hero-core {
-        width: 180px;
-        height: 180px;
+    .skills-header,
+    .projects-header,
+    .experience-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+        margin-bottom: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header:has(.navbar:not(.is-enhanced)) {
+        position: static;
     }
 
-    .hero-core-logo {
-        font-size: 2.8rem;
+    .navbar {
+        flex-wrap: wrap;
+        align-content: center;
+        gap: 0.25rem 1rem;
+        padding-block: 0.5rem;
     }
 
-    .orbit-one {
-        width: 250px;
-        height: 250px;
+    .nav-links {
+        flex-basis: 100%;
+        flex-wrap: wrap;
+        gap: 0.3rem 1rem;
     }
 
-    .orbit-two {
-        width: 300px;
-        height: 300px;
+    .nav-links a {
+        display: block;
+        padding-block: 0.35rem;
     }
 
-    .tech-one {
-        top: 30px;
-        left: -15px;
+    .nav-links a::after {
+        bottom: 3px;
     }
 
-    .tech-two {
-        right: -25px;
-        top: 120px;
+    .navbar.is-enhanced .menu-toggle:not([hidden]) {
+        display: block;
     }
 
-    .tech-three {
-        left: 5px;
-        bottom: 20px;
+    html.nav-open {
+        overflow: hidden;
     }
 
+    .is-enhanced .nav-links:not([hidden]) {
+        position: absolute;
+        inset-block-start: 100%;
+        inset-inline: 0;
+        flex-flow: column nowrap;
+        align-items: center;
+        max-height: calc(100vh - var(--header-height));
+        max-height: calc(100dvh - var(--header-height));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        gap: 0.35rem;
+        padding: 0.8rem 5% 1.1rem;
+        background: var(--background);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 18px 36px rgba(0, 0, 0, 0.35);
+        animation: menuIn 0.2s ease-out;
+    }
+
+    .is-enhanced .nav-links a {
+        min-height: 44px;
+        padding: 0.65rem 0.75rem;
+        font-size: 1.1rem;
+    }
+
+    .hero h2,
+    .hero-description {
+        margin-top: 1rem;
+    }
+
+    .hero-buttons {
+        margin-top: 1.5rem;
+    }
+
+    .section-heading,
+    .contact-content {
+        margin-bottom: 2.5rem;
+    }
+
+    .about-content .about-highlight {
+        font-size: 1.15rem;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .skill-card-full {
+        grid-column: auto;
+    }
+
+    .skill-card,
+    .project-content > p {
+        min-height: auto;
+    }
+
+    .project-visual {
+        height: 190px;
+    }
+
+    .experience-item {
+        grid-template-columns: 20px minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .experience-date,
+    .experience-card {
+        grid-column: 2;
+    }
+
+    .experience-card {
+        padding: 1.5rem;
+    }
+
+    .experience-card-top {
+        flex-direction: column;
+    }
+
+    .experience-points {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-title {
+        font-size: clamp(2.35rem, 8vw, 4rem);
+        letter-spacing: -0.045em;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-card {
+        min-height: 120px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-layout {
+        gap: 1.5rem;
+    }
+
+    .hero-label {
+        letter-spacing: 0.14em;
+    }
+
+    .floating-tech {
+        padding: 0.35rem 0.55rem;
+    }
+
+    .skill-card,
+    .project-content,
+    .experience-card {
+        padding: 1.25rem;
+    }
+}
+
+@keyframes menuIn {
+    from {
+        opacity: 0;
+        translate: 0 -0.4rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
 }
