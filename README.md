@@ -33,6 +33,7 @@ Open [http://127.0.0.1:4173/](http://127.0.0.1:4173/). Serving over HTTP lets th
 - The technology sprite uses selected SVGs from [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0), recolored for the site palette. See the [MIT notice](assets/Devicon-LICENSE.txt). Technology marks identify the respective tools.
 - The CG favicon is part of the portfolio design.
 - [Project evidence](assets/projects/) was captured from local builds. The album uses original synthetic illustrations and a disposable PostgreSQL database. The task and contact interfaces use fictitious API fixtures. The microservices response comes from an isolated Compose environment. Public repository links point to specific published revisions.
+- [Training assets](assets/certifications/) contain the original AWS Academy badge images and certificate copies supplied by the portfolio owner. Each course completion can be verified through Credly. Browsers load the certificate PDFs only when a visitor follows a certificate link.
 
 ## Deployment
 

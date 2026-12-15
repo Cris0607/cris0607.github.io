@@ -725,13 +725,15 @@ ul {
    Featured Projects
 ================================ */
 
-.projects-grid {
+.projects-grid,
+.credentials-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
 }
 
-.project-card {
+.project-card,
+.credential-card {
     min-width: 0;
     border: 1px solid var(--border);
     border-radius: 1.25rem;
@@ -988,6 +990,59 @@ ul {
 
 .service-database span {
     color: #b2d3df;
+}
+
+
+/* ================================
+   Training & Credentials
+================================ */
+
+.credentials-intro {
+    margin-top: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.credential-card {
+    display: grid;
+    grid-template-columns: clamp(4.25rem, 8vw, 7rem) minmax(0, 1fr);
+    align-items: start;
+    gap: 1rem;
+    padding: clamp(1rem, 2.5vw, 1.65rem);
+}
+
+.credential-badge {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.65rem;
+    background: #f5f7fa;
+}
+
+.credential-content {
+    display: grid;
+    gap: 0.55rem;
+}
+
+.credential-content h3 {
+    font-size: clamp(1rem, 1.8vw, 1.3rem);
+}
+
+.credential-issuer,
+.credential-details dt {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.credential-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.15rem;
+    margin-block: 0.2rem;
+}
+
+.credential-details dd {
+    color: var(--text-primary);
+    font-size: 0.9rem;
 }
 
 
@@ -1472,6 +1527,7 @@ ul {
     }
 
     .projects-grid,
+    .credentials-grid,
     .project-lead,
     .project-wide {
         grid-template-columns: minmax(0, 1fr);
