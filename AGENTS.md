@@ -26,3 +26,9 @@
 - Stage files by explicit path. Review the staged diff and run the checks relevant to the change before each commit.
 - Preserve existing work. Do not force-push, use destructive resets, or delete unrelated work.
 - Obtain review and authorization before merging into main or publishing changes.
+
+## Continuity
+
+- Check Git before resuming and read ROADMAP.md and PROGRESS.md when available. Resume at the last documented checkpoint and use existing audits unless the evidence or scope has changed.
+- Save work at coherent checkpoints. After each checkpoint, update the local roadmap and progress notes with completed work, relevant tests, decisions, limitations, and the specific next action.
+- Mark a task complete only after checking its requested outcome. Keep unfinished or blocked work visible and continuity files untracked unless publication is authorized.
