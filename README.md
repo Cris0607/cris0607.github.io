@@ -30,7 +30,7 @@ Open [http://127.0.0.1:4173/](http://127.0.0.1:4173/). Serving over HTTP lets th
 ## Asset credits
 
 - Inter Latin is a variable WOFF2 from the [Google Fonts distribution of Inter](https://fonts.google.com/specimen/Inter), under the [SIL Open Font License](assets/Inter-OFL.txt). The stylesheet declares weights 400 through 800.
-- The technology sprite uses 19 SVGs from [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0), recolored for the site palette. See the [MIT notice](assets/Devicon-LICENSE.txt). Technology marks identify the respective tools.
+- The technology sprite uses selected SVGs from [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0), recolored for the site palette. See the [MIT notice](assets/Devicon-LICENSE.txt). Technology marks identify the respective tools.
 - The CG favicon is part of the portfolio design.
 
 ## Deployment
